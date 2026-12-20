@@ -1,5 +1,6 @@
 :root{
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: ui-rounded, "SF Pro Rounded", "Arial Rounded MT Bold", "Segoe UI", system-ui, sans-serif;
+    font-size: medium;
     background-color: #222222;
     color: #EEEEEE;
 }
