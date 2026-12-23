@@ -7,20 +7,33 @@
 
   <title>Home</title>
 
+  <!--Autodesk CAD viewer CSS stylesheet-->
+  <link rel="stylesheet" href="https://developer.api.autodesk.com/modelderivative/v2/viewers/7.129.0/style.min.css" type="text/css">
+  
+  <!--Dev CSS stylesheet-->
   <link rel="stylesheet" href="styles.css">
 </head>
 
 
 <body>
-  <nav id="navBar"></nav>
+  <nav id="navBar">
+    <!--Monochrome BUBBLES logo-->
+    <img src="https://i.ibb.co/TDdgjv8h/BUBBLES-logo-white-monochrome.png"
+    style="padding-left: 15px; padding-right: 15px;"
+    alt="navbar BUBBLES logo" 
+    border="0"
+    width, height=50px
+    >
+  </nav>
   <script src="navBar.js"></script>
+
 
 <main>
   <!--Band container including patch, name and logo-->
-  <div class="bandContainer" style="margin-bottom: 60px;">
+  <div class="bandContainer" style="margin-bottom: 60px; margin-top: 120px;">
     <!--BUBBLES patch-->
-    <img src="https://i.ibb.co/RkXBvBvb/BUBBLES-patch.jpg" 
-    alt="image of the BUBBLES patch"
+    <img src="https://i.ibb.co/NQczwDh/BUBBLES-Mission-Patch.png"
+    alt="image of the BUBBLES mission patch"
     border="0"
     width, height=200px
     >
@@ -31,9 +44,9 @@
       <p>Bath University Bubble Behaviour and Localisation Experiment System</p>
     </div>
 
-    <!--BUBBLES logo (REPLACE WITH OFFICIAL REXUS LOGO)-->
-    <img src="https://i.ibb.co/ZC7VgrV/BUBBLES-logo.jpg" 
-    alt="image of the BUBBLES logo" 
+    <!--REXUS logo-->
+    <img src="https://i.ibb.co/YBg9rP5n/Rexus-Bexus-Logo-pillars.png"
+    alt="image of the REXUS logo" 
     border="0"
     width, height=200px
     >
@@ -42,9 +55,14 @@
 
 
   <!--Spinnable CAD render-->
-  <div class="centreContainer" style="margin: 200px;">
-    <p>spinnable CAD render here</p>
-  </div>
+  <div id="modelViewer" style="margin: 200px;"></div>
+
+  <!--Autodesk CAD viewer script-->
+  <script src="https://developer.api.autodesk.com/modelderivative/v2/viewers/7.129.0/viewer3D.min.js"></script>
+
+  <!--Dev script-->
+  <script src="fullModelViewer.js"></script>
+
 
 
   <!--Band container including an About Us section and the BUBBLES logo-->
@@ -91,21 +109,11 @@ And it only makes me crazy and a heart like wood
 
 
     <!--BUBBLES logo-->
-    <img src="https://i.ibb.co/ZC7VgrV/BUBBLES-logo.jpg" 
+    <img src="https://i.ibb.co/rgqzjSy/BUBBLES-logo-with-REXUS-18-and-navy-BG-circle.png"
     alt="image of the BUBBLES logo" 
     border="0"
     width, height=200px
     >
-  </div>
-
-
-
-  <!--Footer (replace with custom class later)-->
-  <div class="paragraphContainer" style="margin-top: 120px;">
-    <h2>Footer</h2>
-    <p>
-Images and links and stuff e.t.c
-    </p>
   </div>
 </main>
 
