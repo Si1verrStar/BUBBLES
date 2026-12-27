@@ -37,10 +37,10 @@ app.get("/api/auth/token", async (req, res) => {
         headers: {
             "Content-Type": "application/x-www-form-urlencoded",
             //Converts clientID and clientSecret to one base 64 string
-            "Authorization": "Basic" + Buffer.from(`${clientID}:${clientSecret}`).toString("base64")
+            "Authorization": "Basic " + Buffer.from(`${clientID}:${clientSecret}`).toString("base64")
         },
         //URL body
-        body: "grant_type=client_credentials&scope=viewables:read%20data:read"
+        body: "grant_type=client_credentials&scope=viewables:read data:read"
     });
 
     const data = await response.json();

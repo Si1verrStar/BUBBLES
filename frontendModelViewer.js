@@ -7,7 +7,7 @@ var viewer;
 //Note: access token lasts for 1 hour and must be refreshed by the end of this time
 var options = {
     env: "AutodeskProduction2",
-    api: "streamingV2",
+    api: "https://cdn.derivative.gbr.autodesk.com",
     getAccessToken: async function (onTokenReady) {
         const response = await fetch("http://localhost:3000/api/auth/token");
         const {accessToken, expiresIn} = await response.json();
