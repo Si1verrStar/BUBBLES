@@ -9,9 +9,9 @@ var options = {
     env: "AutodeskProduction2",
     api: "streamingV2",
     getAccessToken: async function (onTokenReady) {
-        const response = await fetch("https://developer.api.autodesk.com/authentication/v2/token");
-        const {access_token, expires_in} = await response.json();
-        onTokenReady(access_token, expires_in);
+        const response = await fetch("http://localhost:3000/api/auth/token");
+        const {accessToken, expiresIn} = await response.json();
+        onTokenReady(accessToken, expiresIn);
     }
 }; 
 
@@ -58,11 +58,10 @@ function onDocumentLoadFailure(viewerErrorCode) {
 
 
 
-/*
- * viewer.loadModel() success callback
- * Invoked after the model"s SVF has been initially loaded
- * It may trigger before any geometry has been downloaded and displayed on-screen
- */
+
+ //viewer.loadModel() success callback
+ //Invoked after the model"s SVF has been initially loaded
+ //It may trigger before any geometry has been downloaded and displayed on-screen
 function onLoadModelSuccess(model) {
     console.log("onLoadModelSuccess()!");
     console.log("Validate model loaded: " + (viewer.model === model));
