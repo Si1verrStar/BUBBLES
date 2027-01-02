@@ -15,6 +15,7 @@
 </head>
 
 
+
 <body>
   <nav id="navBar">
     <!--Monochrome BUBBLES logo-->
@@ -53,14 +54,16 @@
   </div>
 
 
-
   <!--Spinnable CAD render-->
-  <div id="modelViewer" style="margin: 200px;"></div>
-  <!--Autodesk CAD viewer script-->
-  <script src="https://developer.api.autodesk.com/modelderivative/v2/viewers/7.129.0/viewer3D.min.js"></script>
-  <!--Dev script-->
-  <script src="frontendModelViewer.js"></script>
-
+  <div class="bandContainer" style="position: relative; margin-bottom: 60px; margin-top: 80px;">
+    <div id="modelViewer" style="position: relative; width: 800px; height: 500px;"></div>
+    <!--Autodesk CAD viewer script-->
+    <script src="https://developer.api.autodesk.com/modelderivative/v2/viewers/7.129.0/viewer3D.min.js"></script>
+    <!--Dev script-->
+    <script src="frontendModelViewer.js"></script>
+    <!--Model formatting extension script-->
+  <script src="modelFormattingExtension.js"></script>
+</div>
 
 
   <!--Band container including an About Us section and the BUBBLES logo-->
@@ -114,7 +117,5 @@ And it only makes me crazy and a heart like wood
     >
   </div>
 </main>
-
-
 </body>
 </html>

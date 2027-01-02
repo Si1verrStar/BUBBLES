@@ -24,10 +24,8 @@ var options = {
 }; 
 
 
-
 Autodesk.Viewing.Initializer(options, function onInitialized() {
     Autodesk.Viewing.Document.load(documentID, onDocumentLoadSuccess, onDocumentLoadFailure);});
-
 
 
 //Autodesk.Viewing.Document.load() success callback
@@ -44,7 +42,7 @@ function onDocumentLoadSuccess(doc) {
     // Create Viewer instance
     var viewerDiv = document.getElementById("modelViewer");
     var config = {
-        extensions: initGeom.extensions() || []
+        extensions: ["modelFormattingExtension"].concat(initGeom.extensions())
     };
     viewer = new Autodesk.Viewing.Private.GuiViewer3D(viewerDiv, config);
     
@@ -57,13 +55,10 @@ function onDocumentLoadSuccess(doc) {
 }
 
 
-
 //Autodesk.Viewing.Document.load() failure callback
 function onDocumentLoadFailure(viewerErrorCode) {
     console.error("onDocumentLoadFailure() - errorCode:" + viewerErrorCode);
 }
-
-
 
 
 //viewer.loadModel() success callback
@@ -74,7 +69,6 @@ function onLoadModelSuccess(model) {
     console.log("Validate model loaded: " + (viewer.model === model));
     console.log(model);
 }
-
 
 
 //viewer.loadModel() failure callback

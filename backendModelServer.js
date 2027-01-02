@@ -9,7 +9,6 @@ const allowedOrigins = [
 ]
 
 
-
 //Use cors to request resources from seperate origins
 //Checks if origin is either empty or in allowed origins before proceeding
 app.use(cors({
@@ -22,7 +21,6 @@ app.use(cors({
         }
     }
 }));
-
 
 
 //Route handler
@@ -47,7 +45,6 @@ app.get("/api/auth/token", async (req, res) => {
     //Route handler response is json file of the data
     res.json(data);
 });
-
 
 
 //Start server, binding Express to port 3000
