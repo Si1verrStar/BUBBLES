@@ -40,7 +40,7 @@ app.get("/api/auth/token", async (req, res) => {
             "Authorization": "Basic " + Buffer.from(`${clientID}:${clientSecret}`).toString("base64")
         },
         //URL body
-        body: "grant_type=client_credentials&scope=viewables:read data:read"
+        body: "grant_type=client_credentials&scope=viewables:read data:read bucket:read"
     });
 
     const data = await response.json();
